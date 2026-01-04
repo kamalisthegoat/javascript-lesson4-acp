@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sum of arguments</title>
+    </head>
+
+    <body>
+<p id="result"></p>
+<script>
+    function findSum() {
+
+        var Sum = 0;
+        for (i = 0; i < arguments.length; i++) {
+            Sum += arguments[i];
+        }    
+        return Sum;
+    
+}
+    document.getElementById("result").innerHTML = findSum(5, 4, 3, 2, 1);
+
+    </script>
+
+        
+    </body>
+</html>
